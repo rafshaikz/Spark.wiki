@@ -1,4 +1,4 @@
-# Create two tables and insert data into tables (make identical of records in two table and insert a unique row as new record. result has to show the unique record.)
+##### Create two tables and insert data into tables (make identical of records in two table and insert a unique row as new record. result has to show the unique record.)
 
 
 CREATE TABLE t1(
